@@ -1,0 +1,15 @@
+SKILLKWIZ — SAMPLE SKILL ASSESSMENT REPORT
+=========================================
+
+Candidate: Demo Candidate
+Assessment: Sample Technical Skills Assessment
+Skills: C#, Java, SQL
+Percentile Score: 85
+Location: Bangalore
+Status: SAMPLE / DEMONSTRATION ONLY
+
+This is a dummy report provided to demonstrate the download action.
+It is not an official assessment result and is not associated with a real candidate.
+
+SkillKwiz — Skill Assessment Solutions
+https://skillkwizz.com
