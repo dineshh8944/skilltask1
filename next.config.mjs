@@ -11,6 +11,13 @@ try {
   }
 }
 
+
+// <<<<<< HEAD
+// your code
+// =======
+// remote code
+// >>>>>>> 9ce0793
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: "export",
@@ -51,3 +58,6 @@ if (userConfig) {
 }
 
 export default nextConfig;
+
+
+
