@@ -15,8 +15,8 @@ try {
 const nextConfig = {
   output: "export",
   eslint: {
-    ignoreDuringBuilds: true,
-    // output: 'export',
+    // ignoreDuringBuilds: true,
+    output: 'export',
   },
   typescript: {
     ignoreBuildErrors: true,
